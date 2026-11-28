@@ -17,8 +17,8 @@ import java.nio.file.Path
 import kotlin.io.path.listDirectoryEntries
 import kotlin.io.path.readBytes
 
-// テスト用の音声の置き場所。テストは bootstrap/ をカレントディレクトリにして走るので、1つ上からたどる
-private val AUDIO_DIR: Path = Path.of("..", "testdata", "audio")
+// テスト用の音声の置き場所。テストは modules/bootstrap/ をカレントディレクトリにして走るので、2つ上からたどる
+private val AUDIO_DIR: Path = Path.of("..", "..", "testdata", "audio")
 
 // 受け付ける m4a（MP4 のコンテナに AAC の音声を入れたもの）
 private val ACCEPTED_M4A: Path = AUDIO_DIR.resolve("eagle-has-landed.m4a")

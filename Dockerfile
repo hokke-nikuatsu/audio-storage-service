@@ -8,7 +8,7 @@ COPY . .
 # Gradle 本体と依存はキャッシュに置き、2回目からのビルドで取り直さない
 RUN --mount=type=cache,target=/root/.gradle \
     ./gradlew --no-daemon :bootstrap:bootJar \
-    && cp bootstrap/build/libs/bootstrap.jar /app.jar
+    && cp modules/bootstrap/build/libs/bootstrap.jar /app.jar
 
 # 実行の段
 FROM eclipse-temurin:25-jre
