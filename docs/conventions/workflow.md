@@ -13,6 +13,7 @@
 | 仕様 | [.kiro/specs/](../../.kiro/specs/)`<feature>/` | 要件（requirements.md）、設計（design.md）、タスク（tasks.md） | その機能の spec や実装の作業の前 |
 | アーキテクチャの現状 | [docs/architecture.md](../architecture.md) | 今動いているシステムの ER 図、エンドポイントごとのシーケンス図、検証とエラーの分岐のフロー図 | コードを読み書きする作業の前 |
 | 判断の理由 | [docs/adr/](../adr/README.md) | 1つの判断につき1ファイル | 判断の理由を確かめるとき |
+| 簡単に作った箇所 | [docs/shortcuts-and-production.md](../shortcuts-and-production.md) | 今の実装で簡単に作った箇所と、本番運用ならどうするか | 本番運用に向けて手を入れるとき |
 | AI の入口 | [AGENTS.md](../../AGENTS.md)、[CLAUDE.md](../../CLAUDE.md) | 言語、この規約の取り込み、Claude Code 固有の設定 | — |
 | 人の入口 | [README.md](../../README.md) | 概要、起動方法、この表へのリンク | — |
 
