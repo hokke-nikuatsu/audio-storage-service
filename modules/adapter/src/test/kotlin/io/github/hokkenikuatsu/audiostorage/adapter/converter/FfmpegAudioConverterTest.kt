@@ -17,7 +17,7 @@ import kotlin.io.path.inputStream
 import kotlin.io.path.listDirectoryEntries
 
 // テスト用の音声の置き場所。Gradle はモジュールのディレクトリでテストを走らせる。ファイルは scripts/testdata/generate-audio.sh で作る
-private val AUDIO_DIR: Path = Path.of("..", "testdata", "audio")
+private val AUDIO_DIR: Path = Path.of("..", "..", "testdata", "audio")
 
 // 受け付ける m4a（MP4 のコンテナに AAC の音声を入れたもの）
 private val ACCEPTED_M4A: Path = AUDIO_DIR.resolve("eagle-has-landed.m4a")

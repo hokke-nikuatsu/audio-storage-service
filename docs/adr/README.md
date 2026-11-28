@@ -35,4 +35,5 @@
 | [0020](0020-write-tests-with-kotest.md) | テストは Kotest で書く | accepted | 2026-11-27 |
 | [0021](0021-limit-only-review-part-of-design.md) | design.md の行数の上限は、人がレビューする前半だけに掛ける | accepted | 2026-11-27 |
 | [0022](0022-keep-transactions-inside-db-adapter.md) | トランザクションは DB のアダプタの中だけで張り、application では張らない | accepted | 2026-11-28 |
+| [0023](0023-place-layer-modules-under-modules-dir.md) | 層のモジュールは modules/ の下にまとめ、プロジェクトのパスは変えない | accepted | 2026-11-29 |
 <!-- adr-index:end -->

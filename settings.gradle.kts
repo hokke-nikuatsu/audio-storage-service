@@ -16,4 +16,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "audio-storage-service"
 
-include("domain", "application", "adapter", "web", "bootstrap")
+// 層のモジュールは modules/ の下に置き、プロジェクトのパスは :domain のようにルート直下のまま使う
+listOf("domain", "application", "adapter", "web", "bootstrap").forEach { name ->
+    include(name)
+    project(":$name").projectDir = file("modules/$name")
+}
